@@ -1,15 +1,15 @@
-34/IswOhP4ezQDNgUQLT80My+TqIymjGbTfzKpOngOFnrUU7F0toKXBBZgrVCo8Kt7bGI3EV+nnVzT1/EmDY89VY2sH6GIbJnZ2APys9z6XdB8/9IgoNf4lXxcgV9H3U1ShvZulKB7EUj3c8YF48fV22tjMx/iKjoTGI5J15Dfon+/skF6ccZAa5iwYOftay79+M/BJSUpNdlPL/6AS9H7rMfsC+ruPtzGIchrmlTLGCYmec6e1OT4jSHhIH5Kya8OjL36ZdHIh8LlZisRXXzpBeWCKywnMegQcrZgreS9KYQ+nAIGAmOUj7fWY8WiS0BXoQ+ICWGDoInNOjDkr4A4iq9wUESD3ELeT3hJoW7vYl5ClA6XiFjawoiDSGS6zFHRa0YGxdyQKVkXvDPNswD9omf6d1hoMvO+QmuWKoIWjC8ySQykByBv9coIV9Ru1i9zNAUi8E46+i/9y6eiwSvL0PeniYfdZgXnheY1O764E5b2KjT2Z4pM/1fAQZ0oBP
+EZLu5pKoIDlfhqvnB2DtpmTGk0y9uF8aqGVdBOfHXk+Z21h2qEgqnSFgvEl8nfFUaoeiswhhZ58ulJUuzVuHSe3hFBEIwEMHTRdjgp5DggffQAAPNCVpk5H5QJDDy5xAursGHy4IzoKQ2Xj5+w56D7c0pP0rZ+j4GiqnVhONKT8QEazDW9i4wPeMnh2MSM3B5eTdQIOKfTyp0IizCINC9lJwmMCh9qbmRa6/mOz7LhDxQj/KKCkSwRXCY9VOs8t8aJZYu8XNXD7WFytMgTzkmqIjyKroAbgbdIj46Jc4ZUOEncagjdZdBQJEjIyALXKs6pOupfdjFUV3wvbdz+3sSs3WRrJLuevkD3vzowvCkF7MBmJjG/UpGHGSAgAvi0e7P7Ok3pOctr3VB8auZakmOOBxRaFU+zdLlXtF+JKQnw8jmLV5coyoVrjLwg87sOkZDkrTb9r9KCz6XRBwV3DS3nT7ry9AV+8AViQptX8biA3oTwt2YJRvQWe7uGgdiJqU
 {
- "version": "1.17.0",
- "note": "Phát nhạc qua mạng",
+ "version": "1.18.0",
+ "note": "Trợ lý AI chạy nền",
  "exe": {
-  "path": "1.17.0/DeckBridge.exe",
+  "path": "1.18.0/DeckBridge.exe",
   "size": 181760,
-  "sha256": "7558aca009797d305964fb03326fbdfafe301e65196a2a81cbce2a41545372ea"
+  "sha256": "fda6c371ed329fcba2b7f32ba59736a61b8af092266d615026cb02f43b3d187e"
  },
  "firmware": {
-  "path": "1.17.0/firmware.bin",
-  "size": 1509264,
-  "sha256": "b58e8ac8f817214fcc1979910270bfa034b4ad3399362e0326666a60f1a9f86a"
+  "path": "1.18.0/firmware.bin",
+  "size": 1510512,
+  "sha256": "782c9c03036d5c6d666ef5f97add28c769ffe6a7f7b5859ff89e0c1f09f02721"
  }
 }
