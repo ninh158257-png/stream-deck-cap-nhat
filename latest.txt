@@ -1,15 +1,15 @@
-vXDQSoaFtzDSq4nat3SEtzg1/REFRq1wPu5X197hGIZsVLCqiyaqV0DZQP+BVdl7wN77a5Pk34J28oC49FiGheloklPB7f1TZkpKiSvWoOLHRkDqVHshbjcfwMWFadbe6RQ3pvafBK+0nNgqbx+nXtqbV1zupOTOl690EzgyOQPPX+Wi5c/3x/giqaweae+ceaY5kNur552wKcaQU0+Ih1alRY+AnhzvXEoPwqAcHGpVZt8j6ghQXTzWLAUADs8ndLOIx8FmbHkfb64/pD5UQmDxDXA/HhvI1bRDgyDKA2Q6ULVe1BeXyl9UZ5V2FnGOmTrJLofiZzXY6jRo5CYPTPWsjcqHmgaDLTlhFlQ/HDed9jefavJXTVmLWaLqZtJjoFpKVfudX1RZ7eAIu8UEwIV8u8qNpzUVf9LizX1fyo65RJ8oNEYvFJf+LQxMVod4iI1ufC1Gva1GXEc494iUwvVKth61bmtsMaPb/0e0oOA2remcuY9IbKIddgC1iotX
+34/IswOhP4ezQDNgUQLT80My+TqIymjGbTfzKpOngOFnrUU7F0toKXBBZgrVCo8Kt7bGI3EV+nnVzT1/EmDY89VY2sH6GIbJnZ2APys9z6XdB8/9IgoNf4lXxcgV9H3U1ShvZulKB7EUj3c8YF48fV22tjMx/iKjoTGI5J15Dfon+/skF6ccZAa5iwYOftay79+M/BJSUpNdlPL/6AS9H7rMfsC+ruPtzGIchrmlTLGCYmec6e1OT4jSHhIH5Kya8OjL36ZdHIh8LlZisRXXzpBeWCKywnMegQcrZgreS9KYQ+nAIGAmOUj7fWY8WiS0BXoQ+ICWGDoInNOjDkr4A4iq9wUESD3ELeT3hJoW7vYl5ClA6XiFjawoiDSGS6zFHRa0YGxdyQKVkXvDPNswD9omf6d1hoMvO+QmuWKoIWjC8ySQykByBv9coIV9Ru1i9zNAUi8E46+i/9y6eiwSvL0PeniYfdZgXnheY1O764E5b2KjT2Z4pM/1fAQZ0oBP
 {
- "version": "1.16.0",
- "note": "Gọi trợ lý bằng giọng nói",
+ "version": "1.17.0",
+ "note": "Phát nhạc qua mạng",
  "exe": {
-  "path": "1.16.0/DeckBridge.exe",
-  "size": 165888,
-  "sha256": "72e7449aa539c55f58be6d28e351bef827e835eacceec9cd3ec998361f391edf"
+  "path": "1.17.0/DeckBridge.exe",
+  "size": 181760,
+  "sha256": "7558aca009797d305964fb03326fbdfafe301e65196a2a81cbce2a41545372ea"
  },
  "firmware": {
-  "path": "1.16.0/firmware.bin",
-  "size": 1508064,
-  "sha256": "d4d3daade2e93552a0508c5f05ecf32e8ae5734bfef4d7b5344a830e67f83fce"
+  "path": "1.17.0/firmware.bin",
+  "size": 1509264,
+  "sha256": "b58e8ac8f817214fcc1979910270bfa034b4ad3399362e0326666a60f1a9f86a"
  }
 }
