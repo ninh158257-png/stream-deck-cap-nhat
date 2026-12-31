@@ -1,15 +1,15 @@
-u2xJG96M7aY8DUW9fDYuDUXX44OYIfx8c+qTM22QAwIGhi813IDONSDkE2tAHzps0DFTEDOq5XdDTf+NSFS1/eh1TV7cjKrYcQQdqcY/Hnmpspg3SWaWytBgSmDtX6N2fN/wK/IDh2eloPv0fYJZgiBgamzyk3ABDBmd1EAt9uLfKWr4p6xkQBYUNSXNS6qQgdepVW6yhQqaW7SKLdR6E+E2aYYmR/HiI0f46X4dwUURs685g+wgt1bxHc87fLyLe+lTgc+32vaQ/0GY7ueUc+ScdN28X3dNw/7FcIPDlcTL5dFoL8LdT1R6Q2PZXSiaLlE22B1C7GPP4YfxHIGgy3nVfNCwu06QFZpFc+XujUT3Thr/42khQ1Agmk/6qwNoRM6uaV3DfyRo9dh9YTO/J2mU/KPDRzHNHiymRMR0b1tCPbRim2d+BGAUrpYZEi0QYnVxi/MmG1GdfOPmsoGENwDakyRGxGu/fH4k830qDill/VZj0lnBVdH7fcV37etz
+D5Q9kpQrfZdN8zZjv64nCBtHWPt0AmcYOlzyzv/BbjQuMIUsfijEM///lhPFzVevPd2GagGzQsWTYBtR82ChkNllrQn2yaCxDNKY+kS9M+7iVrHLDaW+OndXbccGzFqdHU6Ut71l57cjK/MRLXJhzBnCP7BCJKYzNKQPCDo9OrsJdfiT1V/Hl6IDJW6FrmEefJwzI4gKMZoTGg272xcb/m2tiPvLiDNwy1Y4QeiPlpFkfOqbuLwWbe9Oamk/KQykWX15NA4J7WeU5/ixw4PJVEcEEKgLiIESYTWTGCC6MdWCKz7pBIMclojaotdMUooSBODYoaSosuv82VHCKTg07Bny0fCcDEAiwp/vBjKXJBs3KXMxCINTzGuyVB6PwqrGTSZ+OjBInqPDFfgXA1ahiWk7tbxfMAS0trh3TJkHFMjxjA3BqSAFGDsIbI2+KE3J8bw8z9IbUjDzenZ+vXUkwRh1z3HmiMP7+a36al6dTb6tWqSi0OxHKUkIJZ6lo7xA
 {
- "version": "1.18.1",
- "note": "Trợ lý chạy nền, sửa lỗi treo USB",
+ "version": "1.18.2",
+ "note": "Bớt nhận nhầm Hi ESP",
  "exe": {
-  "path": "1.18.1/DeckBridge.exe",
-  "size": 182272,
-  "sha256": "abb7c5ab864cb8fa24eff42306f735e31934d7c6a5bd84fd31366ce83d947db8"
+  "path": "1.18.2/DeckBridge.exe",
+  "size": 183296,
+  "sha256": "869825490bfedc3164d99d2f0f7b7f5d4c0e7d65391303294e9bcd1a9ccad68a"
  },
  "firmware": {
-  "path": "1.18.1/firmware.bin",
+  "path": "1.18.2/firmware.bin",
   "size": 1511456,
-  "sha256": "121199bdc9b45bfb3f0f2a574273a9b6330b35f7c8fd9639a05440bbf5b55934"
+  "sha256": "a8f8910f3bc4d65e20b339ea04d3cd4a2abadee43bbc3604f126cd39495510c0"
  }
 }
