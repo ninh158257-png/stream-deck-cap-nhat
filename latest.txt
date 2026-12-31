@@ -1,15 +1,15 @@
-D5Q9kpQrfZdN8zZjv64nCBtHWPt0AmcYOlzyzv/BbjQuMIUsfijEM///lhPFzVevPd2GagGzQsWTYBtR82ChkNllrQn2yaCxDNKY+kS9M+7iVrHLDaW+OndXbccGzFqdHU6Ut71l57cjK/MRLXJhzBnCP7BCJKYzNKQPCDo9OrsJdfiT1V/Hl6IDJW6FrmEefJwzI4gKMZoTGg272xcb/m2tiPvLiDNwy1Y4QeiPlpFkfOqbuLwWbe9Oamk/KQykWX15NA4J7WeU5/ixw4PJVEcEEKgLiIESYTWTGCC6MdWCKz7pBIMclojaotdMUooSBODYoaSosuv82VHCKTg07Bny0fCcDEAiwp/vBjKXJBs3KXMxCINTzGuyVB6PwqrGTSZ+OjBInqPDFfgXA1ahiWk7tbxfMAS0trh3TJkHFMjxjA3BqSAFGDsIbI2+KE3J8bw8z9IbUjDzenZ+vXUkwRh1z3HmiMP7+a36al6dTb6tWqSi0OxHKUkIJZ6lo7xA
+E7V+WSe98fXffk95eC7M8wFTTTzGNXPNk7fw+r9nboVq2dHUGDBnD0ILBGYniG/HkCJ5rMlcL6ZQaS22CDatSd7DU1zC2pR6NN4LcDcvX+awx/pV/MbHcMf0+vCT8PU1mwGB1SUhYSmT8mD15Q8WxbG/2Znn0yGf1yT54BFZXYghWuSqg+YrUICPKi06ZEntECp6BwxI8sYhDlOmCpdd+JhS6PY0FG+y4F5G1sX1YhIe0uaosJK2h24voE9LpgU4X0/a5W35bF9Nzp18xU9Nfe1AB5zhSjNtQmmUgzLddFCsTLTrrh8l/0NKiB3EOAsRlFRrUoIbbWkW5slQkSvpuMJPy+fWOyS2gqqccr563Vt4KwYN8QUwZZBnDnLnBTa65fCyr3ZiSRO4YdbDoycMIzllx22ZwjkO7ZXR2RMipdb7NcnXwsNlLiLym0s1lCy9KNsWv2kZErM1kUKsUGhTy1fYC0kzGsqLn9qpevUC/3jpDgeo0VBMiRQlyez9SB0v
 {
- "version": "1.18.2",
- "note": "Bớt nhận nhầm Hi ESP",
+ "version": "1.18.3",
+ "note": "Sửa deck không nhận lệnh",
  "exe": {
-  "path": "1.18.2/DeckBridge.exe",
-  "size": 183296,
-  "sha256": "869825490bfedc3164d99d2f0f7b7f5d4c0e7d65391303294e9bcd1a9ccad68a"
+  "path": "1.18.3/DeckBridge.exe",
+  "size": 183808,
+  "sha256": "a937d8e1a93cbdab788c8a59e66714f7a54132c925ee843e3ac6822c87e7d102"
  },
  "firmware": {
-  "path": "1.18.2/firmware.bin",
-  "size": 1511456,
-  "sha256": "a8f8910f3bc4d65e20b339ea04d3cd4a2abadee43bbc3604f126cd39495510c0"
+  "path": "1.18.3/firmware.bin",
+  "size": 1512096,
+  "sha256": "059ebe502ef56897cca74f45ebae3ace6b7c4494bcdfe4e302a9b485a93226c7"
  }
 }
