@@ -1,15 +1,15 @@
-FiflHp29Y1ywqLCdgcxLr2kTPEoViskClYKo6axa+j62n8nXZelWe2P8JFQWtcOzxTHihEqrriUpVH00eK3KxijF6jb2sUABjJp30SZRkr7jqGvFqQ0rId/Gf7VLU081bUDlMIKZZi0noCuEw3huHHR0kLHQOM6MLe6FYRbcuBop7RqlCLkbh9IZNlNSXYUWLRD1e4eJaa5BniBMZtLu98/wMIZ4frxVypz/sMpWaKpCmabTKjqiWnNyqviMkoqmBQXrBYs6hCr5h43ClsD/Rxgx1489a4SPNn8mlkEY1iAfhAwsID2uQ89/NUBW5J2bBb2Rf/Qt/lLqdgA31/cb2ld1aH621jc3OYw66FwtGHXCEN2Q3MnIQgEXBYX8P2yA/zg+SUKx/pA6iNUrC7F41FhreewB16BDOoyOM8/74T9ugNTQT4o6PJE028yVUVgbhxx/KcXeecmZ+pZ2Ka4hxxCwhyGxikHOX5gDhQmEMuSdp4T90+aK9y/AgzkQBjXv
+xyaHWJFYrUVYrX4ybjYvbId+T1Yiet5kv/gDKydU1EgZ/yDtdTRiZJhs56RlbrjXDR2rNaYEmormwc8Oo8cuFfiZoUabMXPwgHI3epu8P8/gvjXyGAhNYGU+SJoWKeB7YAbJTRFmTB4n7jMd5ihwMyRcepbGPxqc66lgVTkp0tgIhPiXwB39Ca5NsNej7pTAUmig1Fh7dqcAGJfTRVRMuHhJLlg/kGL8m7akYMpbNXVPfKsvQF26HDklV2+4gFTNyUaBPKNaQvsGShxSsJ8cgSy6/ViRFRGv4dc1WeUksRmTaN0VzJmi8fuRc2HqpHP9kbcMxwuWv9Kse9U8PUnY5PnnrdbF/kglYVFdgm9pp3zSaSiX90mfXQySNIwOmkwjNADd8hahGOV1rxwtyL7P0xcL+IqwgtZd62M0hcoHhAgGzROXraSopmxnd1OkAJzC+N2Jagbo4YuXqtNzdA28H7FqHX62okGXrPMkmCFt9/LixbgqXqeZgej8/go7hX6s
 {
- "version": "1.14.1",
- "note": "Bản thử nút Cập nhật",
+ "version": "1.14.2",
+ "note": "Nối lại nhanh sau khi bật máy",
  "exe": {
-  "path": "1.14.1/DeckBridge.exe",
-  "size": 117760,
-  "sha256": "09404cd8756bc7dd9192a7a7d9a6e674f82c81756b7eca749199a7fb51215a5b"
+  "path": "1.14.2/DeckBridge.exe",
+  "size": 122368,
+  "sha256": "b603103915f456475d4c4cd96ee5b4b7aa1d8ae2dd10174f706f40f15d498f6d"
  },
  "firmware": {
-  "path": "1.14.1/firmware.bin",
-  "size": 1498416,
-  "sha256": "c599ab762a9aadc3e4d0cdb4fb2dc36f6f3aa30f0ae4ae1908e07fb035525755"
+  "path": "1.14.2/firmware.bin",
+  "size": 1498448,
+  "sha256": "6d40f2b893e69830d945cf3f5036ea7ee40f72d8fa299d1be05998060ba15add"
  }
 }
