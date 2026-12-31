@@ -1,15 +1,15 @@
-xyaHWJFYrUVYrX4ybjYvbId+T1Yiet5kv/gDKydU1EgZ/yDtdTRiZJhs56RlbrjXDR2rNaYEmormwc8Oo8cuFfiZoUabMXPwgHI3epu8P8/gvjXyGAhNYGU+SJoWKeB7YAbJTRFmTB4n7jMd5ihwMyRcepbGPxqc66lgVTkp0tgIhPiXwB39Ca5NsNej7pTAUmig1Fh7dqcAGJfTRVRMuHhJLlg/kGL8m7akYMpbNXVPfKsvQF26HDklV2+4gFTNyUaBPKNaQvsGShxSsJ8cgSy6/ViRFRGv4dc1WeUksRmTaN0VzJmi8fuRc2HqpHP9kbcMxwuWv9Kse9U8PUnY5PnnrdbF/kglYVFdgm9pp3zSaSiX90mfXQySNIwOmkwjNADd8hahGOV1rxwtyL7P0xcL+IqwgtZd62M0hcoHhAgGzROXraSopmxnd1OkAJzC+N2Jagbo4YuXqtNzdA28H7FqHX62okGXrPMkmCFt9/LixbgqXqeZgej8/go7hX6s
+VnJNoaldS+mE+qp5F/mkBobLVS0eWoWcV0/QuqbVvje4yhc3WrMirfFENjR2uySQ65fhH+otAx1XvQe/BPZEpygPNSrtm9D/e/UqrReLVbpVSUPPlSkTDZOCoibdzVsODKDB2AkaoGKkwyKqxlO+O3OryNwKKf0JxIzLTDnPxMWc+VPpc9yV9UGVxMkmHFX1yeBjPWd8zTtgOf3DunWN2jWwtp8Le6XKZIG9E2zPkmt2TfLXS95hmjI7L0BXAl8ejd49JMX1g7dPy3tAkpW1eZ8/AekoMRFbsiqOWay9vl9OCoYh8BI3NTPSlPoxN/VBRCNQf7296XQy/fv5Z7pH/MHl1jilKDTVQi7z31/byvIMBVx1e9eLgZQmt7JwQU2QT6YLkKMuuopDV+8meatT4BoGbUtO/hJsuk8LojNPV25yIL8wyvsHCGKC0XG5hk0KrZqV+mhGQc8rSPIYtzPVkcO8MlYo8ez0MOlvMPIn0bK8PsqVCY57ntlGYrktJirj
 {
- "version": "1.14.2",
- "note": "Nối lại nhanh sau khi bật máy",
+ "version": "1.15.0",
+ "note": "Trợ lý AI bằng giọng nói",
  "exe": {
-  "path": "1.14.2/DeckBridge.exe",
-  "size": 122368,
-  "sha256": "b603103915f456475d4c4cd96ee5b4b7aa1d8ae2dd10174f706f40f15d498f6d"
+  "path": "1.15.0/DeckBridge.exe",
+  "size": 159744,
+  "sha256": "9cd9618e70bd1718a5cf9335c41e314a8a80a90bf8d625b4df033110cb377734"
  },
  "firmware": {
-  "path": "1.14.2/firmware.bin",
-  "size": 1498448,
-  "sha256": "6d40f2b893e69830d945cf3f5036ea7ee40f72d8fa299d1be05998060ba15add"
+  "path": "1.15.0/firmware.bin",
+  "size": 1507136,
+  "sha256": "326e3a3f7068ae444a864abd153581ec99632c56aa7ec1357394003ee663ed86"
  }
 }
