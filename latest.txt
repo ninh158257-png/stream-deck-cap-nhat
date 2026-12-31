@@ -1,0 +1,15 @@
+jZhd0IJVrHKAY1LqkypRbVRJfUlg6b6BLFcXpkcN4qAjq9av/BjvG63NH3Sqg3fZnTHYL6nNpCEKkSlg1oQYPcOcm699nXhH+lt+a5kLbeVL9vB1dVfzrueUYue9EKOfYL1nz6NnofYovekUIPyKmaw4Qfap5SpxrnrMeTY5e3+bRy79JTo3JHqUZ6LaO3KjnRQ8BT1uqv8ekkIbNuFD44Gx6mcjhg3urdA1zHfHMx5MS2CCm8kzB+UImXIMxVXoLpuCFPPkroJBfhF+Utg2+Ajy5CXlV4HxuDj7BjJgXPYK3aOC6s6oOHh4J8/dBpfBvtWvH9ZJoDCugSMD/0kTVO+lcPNxu7loR+Otz89QXYFn+wDUyOcUV51vnrpPmIULRC2dBGSDUPvKB+WcX2MhPl1DUA5Rr4oEH1OofHwggg5hlFLTgquWPV1JUhj77ulyi/39rGQDeP2HnIIZOutN0/6OdRm4vfoD48MKpxmiQabFRnA2AuVumZDQoonKVY4m
+{
+ "version": "1.14.0",
+ "note": "Tự cập nhật qua mạng",
+ "exe": {
+  "path": "1.14.0/DeckBridge.exe",
+  "size": 117760,
+  "sha256": "bc33605650f56a1d7057f49deac89b24d60b7d24b3804c800d1572ede848da4e"
+ },
+ "firmware": {
+  "path": "1.14.0/firmware.bin",
+  "size": 1498416,
+  "sha256": "b30ec3175bc0f6eff931e2e4f6884c5815008ca553369a5453a808bd540dec4e"
+ }
+}
