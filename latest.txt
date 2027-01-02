@@ -1,15 +1,15 @@
-krrxeF9VToafwkqjxA7FizwsrOSL1M0AKyP7QFY/3GuaC0xrS3nTBO034b1mNHqcCP9SDhQvWlOBSxXnC5V0b6dIR8fXQBiLUOiPbRGLaS5fbH29+05VYd0IhEp+Dt55piCxTl0+T+jey9sfTUSV3dGjamvSydeXOpfisKiKGQgVd9yICJq9Q1rMO6gAV5jErIXgG3UAzNukh0OntIzO0kfq61hSbVMHZX1f0vZZutW22FkUzBSRx40c8iw657J64qbWkNRh5sHe6HCNjZBX1PPJusjAPpLqwboEi+AuDiKIb3tzJoda7967vE7YkVBHMakf1qkOckl25yDxHg/MsBt6IR+3Yi4kM6n8kGPZv0AsWKFrKusDR77xwq1jWySV/hU/RGNrOOGAxFftYu0NSgZk8suC+121mpTaAX9qF14UDxd/GSJMgoQ5KBor/tFjRQY/9NldlV3ar6HAR7rd/ljEyYMR97X1OdHz5SWhEAy6RG1EmlqGkHCFInx+kiwx
+dJfy6dCLtR9AFpg7aam9Wk3VcwL3Wimx/dnTlFv+G7hk0benuwXo5dJVnOrqJU/Q9SN+HhTM3HGuSqBI9NYShgosG+7BOdoOkeGZdWRcWrde2DbhqGmMGR+YljsFhheYw7u0OkGXc6hhWZjIwgYx4grYXPkYovbbS0xA7ust4jGf5ZGPgiPXX4nQCoXEeRVecYXRDf2HI+nNDJd3A4u6/gjcM+qwaiScA6lHTTtDFaSdMToefHojB7mxaj6Eu4BXs3JV5wzeSYyywXS27Bk8JUGT9GY1AZOuDQnEGhSl1ZA1RM7LbUI2DRHmeBq+K+LHCPaAgz4HXu1zQMTz32x9cIzFxn4uaOLjQOlyy72L33aHFCZidfmiVeUJklXxsW+EPidPxCodFGhl1qQrccQxFmaj86TKmqx6vguewkPCZ/TWlAq2Mt4Wa5VzCj+GrcOt2H45S0L7RSFHu3Uk3YfPH4M2muPuvkiIaEo6z58n+WqjjsY9gs+rPkREiQIveqdz
 {
- "version": "1.19.0",
- "note": "Lọc tiếng loa khi chờ gọi",
+ "version": "1.20.0",
+ "note": "Tự nhận ra đang cắm máy tính, điện thoại hay pin dự phòng; ước lượng mức pin dự phòng",
  "exe": {
-  "path": "1.19.0/DeckBridge.exe",
+  "path": "1.20.0/DeckBridge.exe",
   "size": 186880,
-  "sha256": "dfde275daf1d6871b740c9cc9a25d6a017860e0a2f95a977e5469daebf91c592"
+  "sha256": "d7dd9e13ac64804ca1f060945386b9e6f428545e0c1cbd4134b29848046fb46b"
  },
  "firmware": {
-  "path": "1.19.0/firmware.bin",
-  "size": 1512752,
-  "sha256": "daea721d071c511956cee953b8e3bf62638570cadba0cfd7c4b131b6569687af"
+  "path": "1.20.0/firmware.bin",
+  "size": 1518480,
+  "sha256": "8d9f6daee8ebe5a812949ffe284a5a714822f290c8c10392e83418ba6d00df49"
  }
 }
