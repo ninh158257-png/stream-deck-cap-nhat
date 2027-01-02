@@ -1,15 +1,15 @@
-MlkkE0DJaiHQIWYUt9P3jiY3AZCmJxmH1CDTsKtaTDIBHVr18NwRwRc04WucDsM5DUiDoDwya9hRa0ro0c8dcPhDLb79AYvjZ+zYmtfjnixFXraAPlMSvUpFSAIyt7Imj2T/s2cAtlK5tt+7SpxLi+tUfBxxul8uDkWw/UgwkhuzM9B/wW+yRlD73YfaDXo6JVOWJ0aR9uBRE+OgMVbpuCKpTTu7KTZs13Rz1NWC98U608dyJ3KD0ijrT/mux6vejj6M30AONLttGYbes16amv48FxyKFaGa5MR4HZCVkXKOPU4MRkt4L/r8L/77p/cSNs/YeiXJDMLicl99JPN4Fb6O2e3GE0j8fvXfEd+Mv2ZtjhsnfEw+QmfVEnd2jWujfRrpckVfCDhhhNjwhTap1KKklcP/BejBqjJAQrjYC11lwpClmAs+NFQbfLeMxe4s5eAjMbiYDzNJt8Uq5JLENOYJbsGUZormzYPyW0FGld/AO6kMHCqvyXvUu7lRN18V
+krrxeF9VToafwkqjxA7FizwsrOSL1M0AKyP7QFY/3GuaC0xrS3nTBO034b1mNHqcCP9SDhQvWlOBSxXnC5V0b6dIR8fXQBiLUOiPbRGLaS5fbH29+05VYd0IhEp+Dt55piCxTl0+T+jey9sfTUSV3dGjamvSydeXOpfisKiKGQgVd9yICJq9Q1rMO6gAV5jErIXgG3UAzNukh0OntIzO0kfq61hSbVMHZX1f0vZZutW22FkUzBSRx40c8iw657J64qbWkNRh5sHe6HCNjZBX1PPJusjAPpLqwboEi+AuDiKIb3tzJoda7967vE7YkVBHMakf1qkOckl25yDxHg/MsBt6IR+3Yi4kM6n8kGPZv0AsWKFrKusDR77xwq1jWySV/hU/RGNrOOGAxFftYu0NSgZk8suC+121mpTaAX9qF14UDxd/GSJMgoQ5KBor/tFjRQY/9NldlV3ar6HAR7rd/ljEyYMR97X1OdHz5SWhEAy6RG1EmlqGkHCFInx+kiwx
 {
- "version": "1.18.4",
- "note": "Micro nghe tốt hơn khi hỏi",
+ "version": "1.19.0",
+ "note": "Lọc tiếng loa khi chờ gọi",
  "exe": {
-  "path": "1.18.4/DeckBridge.exe",
-  "size": 183296,
-  "sha256": "894de5eeac2fc9de285e29ec971f09e268763c135632420e5aa0bc018fe1e4d0"
+  "path": "1.19.0/DeckBridge.exe",
+  "size": 186880,
+  "sha256": "dfde275daf1d6871b740c9cc9a25d6a017860e0a2f95a977e5469daebf91c592"
  },
  "firmware": {
-  "path": "1.18.4/firmware.bin",
-  "size": 1512320,
-  "sha256": "b539c9401c301ee7af7f65d6fcdda5c916f2e4c7d3003f3c9d943538dbb0352f"
+  "path": "1.19.0/firmware.bin",
+  "size": 1512752,
+  "sha256": "daea721d071c511956cee953b8e3bf62638570cadba0cfd7c4b131b6569687af"
  }
 }
