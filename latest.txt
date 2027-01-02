@@ -1,15 +1,15 @@
-aj2Dru4eDOch8Ysgaxn1DXiLvls4S/eh4MkSnG+dK0nW+U4IWx22cucLKqGP4yE7GDoMic4Gx8GN9uPXQVBY6njU8/iE6bx7m3IsJNcn9Sy5gYsX7l5CBzMn9jSR/65tSF1T8slhHocAzJywibbS6y88cVUQl10u10F64sDiW92+ylvGFtqhPz10RfgIGJh6UiHa7OchoS8DNj4eSezOvhh6Ts+j6D70aFE2nBU239HBCtsB6liUIEGTOjE0hVJr/4BySeEHsGQ8pdpT+5z28FrwfLUokkl5ZzXthwNKDlIlGE7QcTtDE75PtcWtQQQFIEl3WczI8b/oUmp42Wa3bI+wpME09mb5vmlwkykBL8jV5O7soMnXud4UEcppaToG9xv9ctnMIkYoTH09AoMoURH/M5QQB8qPDdd9yFpxXk1ZS0zWUfk6xXr8VcKgTar1BMZsjt6ht+4Mfxxz55tXsdzqPW53uxUICe+PwPTKAFQFr9MDiQS8M3E4IJhOGOd+
+sqChBJz7krOdnlVBT0JeCvoMOiGNN6eTVLnKeRcgO2sKS7Vlz2Liy0fkJt1qppZnBqiEvtYrthaNfFX9l/da6e43jpzSSsY1EkPcrvlBsulBNsBPIemmZvNLo6eDsyqQbVCsytiEGP3pdcMYz7mmAyA7z7sUAs3ZbQ3He/ABxFLBI79389ysyTQdL38QxfpQDIVhwYjP5VMrHXooBtNcikDjrBvNMXtfuwrS5eGxNOwP+rqAEw2IaG++eViSlQd+vpKo4YPuxaaG2Gz68A7S4rya5A5p/ZuBYMza1e6FagxxDaAkCii0/E/J8rFhzh8psEY2cdZ4/X7Jih6R/Yv/DypNIgqzbSIxvHZhoKTLguX3CLkAHQInUFyn/ZVoWPuP0DqbVzJdPWsfcrJ7eEVPpU66C7L47fI5GPdUdX3WMl8BU90/prdpCdQRv4J5qPayDsLFdxwedwl9WjX5p10AEBeCUke0Re5Fjqt1y20niJaUvT5cMj7+7bt9yDe3vC3k
 {
- "version": "1.21.0",
- "note": "Nhập thẳng phần trăm pin dự phòng, deck tự chỉnh cho sát hơn",
+ "version": "1.21.1",
+ "note": "Nhập phần trăm pin dự phòng; nhận đúng Windows 11 khi DeckBridge chưa mở",
  "exe": {
-  "path": "1.21.0/DeckBridge.exe",
+  "path": "1.21.1/DeckBridge.exe",
   "size": 186880,
-  "sha256": "52b3b4a8986723be01cbdb7247540eebe2ef3a92fa271d016958ed68a3d5a0ea"
+  "sha256": "43841c2a3a9673b0183b9332199ce2ed9bd51ad6648c3f22dbddcb474b8e2032"
  },
  "firmware": {
-  "path": "1.21.0/firmware.bin",
+  "path": "1.21.1/firmware.bin",
   "size": 1519648,
-  "sha256": "cd0e7f3c1a665b106760f883ece3ad7e7c400eb9623a341e1787b08bc74cc50f"
+  "sha256": "25417b6575788aedf7d9e5d71c8b0c9f77306a78504bf7910f02565d03313432"
  }
 }
